@@ -624,6 +624,18 @@ input:focus-visible {
   box-shadow: 0 24px 40px -16px var(--shadow-color);
 }
 .alumni-card:hover::before { transform: scaleX(1); }
+.alumni-photo {
+  width: 84px; height: 84px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1.2rem;
+  border: 2px solid var(--border-soft);
+}
+.alumni-photo img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  display: block;
+}
 .alumni-avatar {
   width: 84px; height: 84px;
   border-radius: 50%;
@@ -648,7 +660,7 @@ input:focus-visible {
   color: var(--navy);
   border: 1px solid var(--border-soft);
 }
-.alumni-links { display: flex; gap: 0.8rem; border-top: 1px solid var(--border-soft); padding-top: 1rem; }
+.alumni-links { display: flex; align-items: center; gap: 0.8rem; border-top: 1px solid var(--border-soft); padding-top: 1rem; }
 .alumni-links a {
   width: 36px; height: 36px;
   border-radius: 50%;
@@ -660,7 +672,84 @@ input:focus-visible {
 .alumni-links a:hover { background: var(--gradient-brand); color: var(--white); transform: translateY(-3px); }
 .alumni-links svg { width: 16px; height: 16px; }
 
-/* ---- Timeline ---- */
+/* ---- Alumni Story Toggle & Article ---- */
+.story-toggle {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--blue);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  background: var(--gray-light);
+  border: 1px solid var(--border-soft);
+  transition: all 0.3s var(--ease);
+}
+.story-toggle:hover { background: var(--gradient-brand); color: var(--white); border-color: transparent; }
+.story-toggle svg { width: 13px; height: 13px; transition: transform 0.35s var(--ease); }
+.story-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+.alumni-article {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.5s var(--ease), opacity 0.4s var(--ease), margin-top 0.4s var(--ease);
+  opacity: 0;
+}
+.alumni-article.open {
+  max-height: none;
+  opacity: 1;
+  margin-top: 1.6rem;
+}
+.alumni-article-inner {
+  border-top: 1px solid var(--border-soft);
+  padding-top: 1.6rem;
+}
+.alumni-article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.2rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-bottom: 1.4rem;
+}
+.alumni-article-meta span { white-space: nowrap; }
+.alumni-article h4 {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--navy);
+  margin: 1.6rem 0 0.6rem;
+}
+.alumni-article h4:first-of-type { margin-top: 0; }
+.alumni-article p { color: var(--text-dark); font-size: 0.95rem; line-height: 1.7; margin-bottom: 0.8rem; }
+.alumni-article ul { margin: 0 0 0.9rem 1.1rem; padding: 0; }
+.alumni-article li { color: var(--text-dark); font-size: 0.93rem; line-height: 1.65; margin-bottom: 0.45rem; }
+.alumni-article .project-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--cyan);
+  background: rgba(6,182,212,0.08);
+  border: 1px solid rgba(6,182,212,0.25);
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+.alumni-article-quote {
+  border-left: 3px solid var(--blue);
+  padding: 0.8rem 0 0.8rem 1.1rem;
+  margin: 1.2rem 0;
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 0.93rem;
+}
+
+
 .timeline-section { padding: var(--section-pad) 0; background: var(--white); }
 .timeline-header { text-align: center; max-width: 600px; margin: 0 auto 4rem; }
 .timeline-header .section-sub { margin: 0 auto; }

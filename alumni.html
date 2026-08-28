@@ -107,7 +107,7 @@
       "@id": "https://nexmotiontechnologies.co.za/alumni#tshegofatso-mohlala",
       "name": "Tshegofatso Mohlala",
       "jobTitle": "Backend Developer Intern",
-      "image": "https://nexmotiontechnologies.co.za/assets/images/alumni-tshegofatso-mohlala.jpg",
+      "image": "https://nexmotiontechnologies.co.za/alumni/images/alumni-tshegofatso-mohlala.jpg",
       "sameAs": [
         "https://www.linkedin.com/in/tshegofatso-mohlala-a54a63237",
         "https://github.com/TSHEGOFATSOMOHLALA"
@@ -120,7 +120,7 @@
       "@id": "https://nexmotiontechnologies.co.za/alumni#neo-toyi",
       "name": "Neo Toyi",
       "jobTitle": "Frontend Developer Intern",
-      "image": "https://nexmotiontechnologies.co.za/assets/images/alumni-neo-toyi.jpg",
+      "image": "https://nexmotiontechnologies.co.za/alumni/images/alumni-neo-toyi.jpg",
       "sameAs": [
         "https://www.linkedin.com/in/neo-toyi-ba981a3b6",
         "https://github.com/princetoyi"
@@ -315,40 +315,137 @@
     <div class="spotlight-header">
       <span class="eyebrow">Alumni Spotlight</span>
       <h2 class="section-heading">The First Chapter's Pioneers</h2>
-      <p class="section-sub">Replace these placeholder profiles with your own alumni photos, bios and links.</p>
+      <p class="section-sub">Real photos, real projects — click into each story to read the full account of what they built.</p>
     </div>
 
     <div class="alumni-grid">
 
       <article class="alumni-card" data-reveal="up" itemscope itemtype="https://schema.org/Person">
-        <div class="alumni-avatar" aria-hidden="true">TM</div>
+        <div class="alumni-photo"><img src="images/alumni-tshegofatso-mohlala.jpg" alt="Portrait of Tshegofatso Mohlala" itemprop="image" loading="lazy"></div>
         <h3 itemprop="name">Tshegofatso Mohlala</h3>
         <p class="alumni-role" itemprop="jobTitle">Backend Developer Intern</p>
-        <p class="alumni-bio">Built the first stable API layer and mentored two later cohorts on clean architecture and testing practices. Tshegofatso worked on the Taskflow Management App (Backend).</p>
+        <p class="alumni-bio">Sole developer of the TaskFlow backend, built end-to-end across six phases — authentication, Firestore data layer, push notifications, and scheduled jobs. Also onboarded onto Revive My Neighbourhood from a blank slate.</p>
         <div class="alumni-skills">
-          <span>Cloud Infrastructure</span><span>REST APIs</span><span>System Design</span>
+          <span>Python</span><span>FastAPI</span><span>Firebase</span><span>React Native</span>
         </div>
         <div class="alumni-links">
           <a href="https://www.linkedin.com/in/tshegofatso-mohlala-a54a63237" target="_blank" rel="noopener" aria-label="Tshegofatso Mohlala on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 5 3.87 6 2.5 6S0 5 0 3.5 1.12 1 2.5 1 4.98 2 4.98 3.5zM.5 8h4V23h-4V8zm7 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.6c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.5V23h-4V8z"/></svg></a>
           <a href="https://github.com/TSHEGOFATSOMOHLALA" target="_blank" rel="noopener" aria-label="Tshegofatso Mohlala on GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.28 5.68.42.36.78 1.08.78 2.17v3.22c0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.66 18.35.5 12 .5z"/></svg></a>
+          <button class="story-toggle" aria-expanded="false" aria-controls="article-tshego" data-story-toggle>
+            <span class="story-toggle-label">Read Full Story</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="alumni-article" id="article-tshego">
+          <div class="alumni-article-inner">
+            <div class="alumni-article-meta">
+              <span>Software Developer Intern</span>
+              <span>Remote · MICT SETA placement</span>
+              <span>Feb 2026 – Jul 2026</span>
+            </div>
+
+            <span class="project-tag">Project — TaskFlow Backend</span>
+            <h4>Building The Backend Alone</h4>
+            <p>Tshegofatso was the sole developer behind the backend powering TaskFlow, a task management app built with Flutter, FastAPI and Firebase. The build ran across six phases: authentication, CRUD operations, a Firestore data layer, Firebase Cloud Messaging push notifications, APScheduler-driven background jobs, and a pytest test suite.</p>
+            <ul>
+              <li>Exposed the API publicly via ngrok so Neo could integrate the Flutter frontend against it live.</li>
+              <li>Delivered a working push-notification pipeline and scheduled task reminders end-to-end.</li>
+            </ul>
+            <p>The experience taught her how to structure a FastAPI backend around Firestore rather than a traditional relational database — and where the real gap sits between a working dev backend and a production-ready one: deployment, monitoring, docs, security and load testing aren't an afterthought, they're their own phase of the work.</p>
+
+            <span class="project-tag">Project — Revive My Neighbourhood</span>
+            <h4>Onboarding From A Blank Slate</h4>
+            <p>On Revive My Neighbourhood, a civic engagement app built with React Native and Expo, she started from zero: setting up the Expo environment, configuring Firebase credentials through <code>EXPO_PUBLIC_</code>-prefixed environment variables, and establishing the git branching workflow the rest of the team then followed.</p>
+            <ul>
+              <li>Got a new mobile codebase running from nothing and unblocked SDK compatibility issues independently.</li>
+              <li>Set the git branching convention the team worked from, and implemented multiple frontend screens.</li>
+            </ul>
+
+            <span class="project-tag">Report — Sprint 2 System Design</span>
+            <h4>Writing The Architecture Down</h4>
+            <p>She authored a formal system design research report for her mentor, covering scalable architecture across Firebase, FCM, Firestore, geofencing and AI-based hotspot detection — a mentor-reviewed document that framed the technical direction for a key sprint, and her first real exercise in reasoning about architecture decisions in writing rather than just in code.</p>
+
+            <h4>Challenges Overcome</h4>
+            <ul>
+              <li>Diagnosed and resolved Expo SDK compatibility issues when standing up the Revive My Neighbourhood environment from scratch.</li>
+              <li>On her own initiative, flagged that TaskFlow's ngrok-based setup was demo-only, and identified the need for proper hosting, CI/CD, API docs, monitoring, security hardening and load testing as the internship moved into its closing phase.</li>
+            </ul>
+
+            <h4>Beyond NexMotion</h4>
+            <p>Alongside her internship work, she independently built and shipped <strong>subnetcalc</strong>, a personal Python CLI and web tool for IPv4/IPv6 subnetting — complete with VLSM, supernetting, GitHub Actions CI, and GitHub Pages deployment.</p>
+
+            <blockquote class="alumni-article-quote">"Mr. Kgabale has been an excellent mentor to have on this internship, equally comfortable moving between backend and frontend, quick to unblock issues, and generous with his knowledge whenever something wasn't clicking for me."</blockquote>
+
+            <h4>What's Next</h4>
+            <p>Closing out remaining production-readiness gaps on TaskFlow's backend — proper hosting, CI/CD via GitHub Actions, Swagger/OpenAPI docs, monitoring and load testing — while pursuing a full-time role in software engineering, network engineering or cybersecurity.</p>
+          </div>
         </div>
       </article>
 
       <article class="alumni-card" data-reveal="up" itemscope itemtype="https://schema.org/Person">
-        <div class="alumni-avatar" aria-hidden="true">NT</div>
+        <div class="alumni-photo"><img src="images/alumni-neo-toyi.jpg" alt="Portrait of Neo Toyi" itemprop="image" loading="lazy"></div>
         <h3 itemprop="name">Neo Toyi</h3>
         <p class="alumni-role" itemprop="jobTitle">Frontend Developer Intern</p>
-        <p class="alumni-bio">Led the first customer-facing dashboard build and helped set the component standards the team still uses today. Neo worked on the Pampiri Invoice System (Frontend).</p>
+        <p class="alumni-bio">Appointed Project Leader on TaskFlow, coordinating a three-person team while building the full Flutter mobile experience end to end — from task lifecycle to authentication to backend integration.</p>
         <div class="alumni-skills">
-          <span>Website Development</span><span>Firebase</span><span>UI/UX Design</span>
+          <span>Flutter</span><span>Dart</span><span>Firebase</span><span>REST APIs</span>
         </div>
         <div class="alumni-links">
           <a href="https://www.linkedin.com/in/neo-toyi-ba981a3b6" target="_blank" rel="noopener" aria-label="Neo Toyi on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 5 3.87 6 2.5 6S0 5 0 3.5 1.12 1 2.5 1 4.98 2 4.98 3.5zM.5 8h4V23h-4V8zm7 0h3.8v2.05h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V23h-4v-6.6c0-1.57-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.5V23h-4V8z"/></svg></a>
           <a href="https://github.com/princetoyi" target="_blank" rel="noopener" aria-label="Neo Toyi on GitHub"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.66.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55v-2c-3.2.7-3.87-1.36-3.87-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.78 1.2 1.78 1.2 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.28 5.68.42.36.78 1.08.78 2.17v3.22c0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.66 18.35.5 12 .5z"/></svg></a>
+          <button class="story-toggle" aria-expanded="false" aria-controls="article-neo" data-story-toggle>
+            <span class="story-toggle-label">Read Full Story</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="alumni-article" id="article-neo">
+          <div class="alumni-article-inner">
+            <div class="alumni-article-meta">
+              <span>Software Developer Intern</span>
+              <span>Remote</span>
+              <span>Mar 2026 – Sep 2026</span>
+            </div>
+
+            <span class="project-tag">Project — TaskFlow Mobile App</span>
+            <h4>Leading The Frontend, And The Team</h4>
+            <p>TaskFlow is a mobile-first workforce execution platform built for SMEs with non-desk workers — retail, logistics, cleaning, construction, hospitality — replacing fragmented WhatsApp threads and spreadsheets with a structured task-management system. Neo was appointed Project Leader, taking responsibility for the frontend workstream and coordinating a three-person team through planning and delivery.</p>
+            <ul>
+              <li>Led sprint planning and execution: sprint goals, task allocation and implementation roadmaps.</li>
+              <li>Built the full Flutter task lifecycle — creation, editing, deletion, assignment and completion — plus priorities, deadlines and role-based dashboards for employees and employers.</li>
+              <li>Implemented Firebase Authentication and Firestore data storage, then integrated the Flutter frontend with a FastAPI/Python backend via REST API, including JWT authentication and secure token storage with flutter_secure_storage.</li>
+              <li>Used flutter_bloc for state management, Dio for networking, and go_router for navigation, while also working on offline functionality and data synchronisation.</li>
+            </ul>
+            <p>Leading the project meant learning to work with formal documentation — a Business Requirements Document, Software Requirements Specification, sprint roadmaps and pitch materials — alongside the end-to-end technical integration between frontend and backend.</p>
+
+            <span class="project-tag">Project — Pampiri Invoice</span>
+            <h4>Disciplined Bug Fixing On A Live Product</h4>
+            <p>On Pampiri Invoice, NexMotion's Flutter invoicing app, Neo focused on frontend development and bug fixing — identifying and resolving invoice-related issues, then validating each fix before it shipped.</p>
+            <ul>
+              <li>Worked on a dedicated fixes branch rather than committing directly to main, then pushed validated fixes to GitHub.</li>
+              <li>Built a practical workflow around <code>flutter pub get</code>, <code>flutter analyze</code> and <code>flutter build apk --debug</code> to test and confirm changes before submission.</li>
+            </ul>
+
+            <span class="project-tag">Project — NexMotion Alumni Website</span>
+            <h4>Shipping This Very Site</h4>
+            <p>A separate web-development project completed during the internship: this Alumni Website itself, structured across index.html, alumni.html, styles.css and script.js, refined across several rounds covering SEO, accessibility, brand alignment and animation — including handling its deployment and ongoing maintenance.</p>
+
+            <h4>Challenges Overcome</h4>
+            <ul>
+              <li>Transitioned into software development from an Electrical Technology/Engineering background, learning new concepts from the ground up.</li>
+              <li>Picked up Flutter, Dart, Firebase, Python, FastAPI, REST APIs, Git and GitHub through independent research and consistent practice.</li>
+              <li>Took on Project Leader responsibilities for TaskFlow, building stronger leadership, coordination and decision-making skills along the way.</li>
+              <li>Balanced university studies with internship responsibilities through disciplined time management.</li>
+            </ul>
+
+            <blockquote class="alumni-article-quote">A word for his mentor, Mr. Bokang Kgabale — whose guidance shaped how Neo approached leading the TaskFlow team and integrating frontend with backend.</blockquote>
+          </div>
         </div>
       </article>
 
     </div>
+
   </div>
 </section>
 

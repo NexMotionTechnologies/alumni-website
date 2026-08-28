@@ -218,6 +218,36 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  /* ------------------------------ Alumni story toggle ------------------------------ */
+  document.querySelectorAll('[data-story-toggle]').forEach(btn => {
+    const panel = document.getElementById(btn.getAttribute('aria-controls'));
+    const label = btn.querySelector('.story-toggle-label');
+    if (!panel) return;
+
+    btn.addEventListener('click', () => {
+      const isOpen = panel.classList.contains('open');
+
+      if (isOpen) {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        requestAnimationFrame(() => {
+          panel.style.maxHeight = '0px';
+        });
+        panel.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        if (label) label.textContent = 'Read Full Story';
+      } else {
+        panel.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+        btn.setAttribute('aria-expanded', 'true');
+        if (label) label.textContent = 'Collapse Story';
+        panel.addEventListener('transitionend', function handler() {
+          if (panel.classList.contains('open')) panel.style.maxHeight = 'none';
+          panel.removeEventListener('transitionend', handler);
+        });
+      }
+    });
+  });
+
   /* ------------------------------ Gallery filtering ------------------------------ */
   const filterChips = document.querySelectorAll('.filter-chip');
   const galleryItems = document.querySelectorAll('.gallery-item');
